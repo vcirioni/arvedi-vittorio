@@ -15,7 +15,8 @@ public class LabGit {
      */
     public class Main {
         public static void main(String[] args) {
-            System.out.println("Ciao classe");
+            String nome = "Marco";
+            System.out.println("Ciao " + nome);
         }
     }
 
